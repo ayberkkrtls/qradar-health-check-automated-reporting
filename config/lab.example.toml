@@ -1,0 +1,55 @@
+[instance]
+label = "LAB"
+base_url = "https://qradar.example.invalid"
+api_version = "28.0"
+token_env = "QRADAR_SEC_TOKEN"
+ca_bundle = ""
+# Optional, only for authorized port-forwarded labs:
+# connect_ip = ""
+# tls_legacy_x509 = false
+# tls_peer_sha256 = ""
+timezone = "Europe/Istanbul"
+output_dir = "reports/live"
+
+[collection]
+ariel_enabled = false
+offenses_enabled = true
+page_size = 100
+max_pages = 200
+request_timeout_seconds = 20
+search_timeout_seconds = 180
+
+[silence]
+warning_minutes = 30
+critical_minutes = 120
+
+[silence.overrides."106"]
+warning_minutes = 1560
+critical_minutes = 2880
+
+[capacity]
+reference_eps = 0
+# Read-only deployment license pool; enable after target API confirmation.
+license_enabled = false
+# Enable only if Ariel token visibility matches the entire EPS license pool.
+license_compare_ariel = false
+
+[health]
+# Enable only after validating Health Metrics in the target deployment.
+# Requires collection.ariel_enabled = true.
+enabled = false
+cpu_warning_percent = 80
+cpu_critical_percent = 90
+ram_warning_percent = 80
+ram_critical_percent = 90
+# Disk is opt-in. Verify the target's DiskUsage unit against byte metrics.
+disk_enabled = false
+disk_usage_unit = "ratio"
+disk_warning_percent = 85
+disk_critical_percent = 95
+# Read-only HA management API; independent of Ariel.
+ha_enabled = false
+
+[report]
+# Optional: install the PDF extra and verify a demo before enabling for daily runs.
+pdf_enabled = false

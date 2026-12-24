@@ -1,0 +1,233 @@
+{
+  "log_sources": [
+    {
+      "id": 101,
+      "name": "FW-01",
+      "enabled": true,
+      "last_event_time": 1797832680000,
+      "status": {
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "id": 102,
+      "name": "DC-01",
+      "enabled": true,
+      "last_event_time": 1797830100000,
+      "status": {
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "id": 103,
+      "name": "DB-AUDIT",
+      "enabled": true,
+      "last_event_time": 1797822000000,
+      "status": {
+        "status": "SUCCESS"
+      }
+    },
+    {
+      "id": 104,
+      "name": "ESKI-VPN",
+      "enabled": false,
+      "last_event_time": 1797573600000,
+      "status": {
+        "status": "DISABLED"
+      }
+    },
+    {
+      "id": 105,
+      "name": "YENI-LINUX",
+      "enabled": true,
+      "last_event_time": null,
+      "status": {
+        "status": "N/A"
+      }
+    },
+    {
+      "id": 106,
+      "name": "ERP-GECE",
+      "enabled": true,
+      "last_event_time": 1797796800000,
+      "status": {
+        "status": "SUCCESS"
+      }
+    }
+  ],
+  "offenses": [
+    {
+      "id": 201,
+      "status": "OPEN",
+      "magnitude": 9,
+      "start_time": 1797829200000
+    },
+    {
+      "id": 202,
+      "status": "OPEN",
+      "magnitude": 6,
+      "start_time": 1797825600000
+    },
+    {
+      "id": 203,
+      "status": "OPEN",
+      "magnitude": 3,
+      "start_time": 1797822000000
+    },
+    {
+      "id": 204,
+      "status": "CLOSED",
+      "magnitude": 10,
+      "start_time": 1797818400000
+    }
+  ],
+  "events_1h": {
+    "events": [
+      {
+        "total_events": 3600000
+      }
+    ]
+  },
+  "events_24h": {
+    "events": [
+      {
+        "total_events": 69120000
+      }
+    ]
+  },
+  "host_health": {
+    "events": [
+      {
+        "host_name": "DEMO-CONSOLE",
+        "metric_id": "IdleCpu",
+        "avg_value": 65,
+        "min_value": 52,
+        "max_value": 78,
+        "samples": 24,
+        "last_event": 1797832740000
+      },
+      {
+        "host_name": "DEMO-CONSOLE",
+        "metric_id": "SystemMemoryUsed",
+        "avg_value": 83,
+        "min_value": 80,
+        "max_value": 87,
+        "samples": 24,
+        "last_event": 1797832740000
+      }
+    ]
+  },
+  "disk_health": {
+    "events": [
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskUsage",
+        "Element": "/store",
+        "avg_value": 0.86,
+        "min_value": 0.84,
+        "max_value": 0.88,
+        "samples": 60
+      },
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskSpaceUsed",
+        "Element": "/store",
+        "avg_value": 86000000000,
+        "min_value": 84000000000,
+        "max_value": 88000000000,
+        "samples": 60
+      },
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskSpaceTotal",
+        "Element": "/store",
+        "avg_value": 100000000000,
+        "min_value": 100000000000,
+        "max_value": 100000000000,
+        "samples": 2
+      },
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskUsage",
+        "Element": "/opt",
+        "avg_value": 0.32,
+        "min_value": 0.31,
+        "max_value": 0.33,
+        "samples": 60
+      },
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskSpaceUsed",
+        "Element": "/opt",
+        "avg_value": 6400000000,
+        "min_value": 6200000000,
+        "max_value": 6600000000,
+        "samples": 60
+      },
+      {
+        "Hostname": "DEMO-CONSOLE",
+        "Metric ID": "DiskSpaceTotal",
+        "Element": "/opt",
+        "avg_value": 20000000000,
+        "min_value": 20000000000,
+        "max_value": 20000000000,
+        "samples": 2
+      }
+    ]
+  },
+  "top_sources": {
+    "events": [
+      {
+        "logsourceid": 101,
+        "total_events": 50000000
+      },
+      {
+        "logsourceid": 102,
+        "total_events": 15000000
+      },
+      {
+        "logsourceid": 103,
+        "total_events": 4100000
+      },
+      {
+        "logsourceid": 106,
+        "total_events": 20000
+      }
+    ]
+  },
+  "ha_hosts": [
+    {
+      "id": 501,
+      "hostname": "DEMO-CONSOLE",
+      "status": "Active",
+      "primary_server_id": 601,
+      "secondary_server_id": 602
+    }
+  ],
+  "ha_servers": [
+    {
+      "server_id": 601,
+      "managed_host_id": 501,
+      "hostname": "DEMO-PRIMARY",
+      "status": "ACTIVE"
+    },
+    {
+      "server_id": 602,
+      "managed_host_id": 501,
+      "hostname": "DEMO-SECONDARY",
+      "status": "STANDBY"
+    }
+  ],
+  "license_pool": {
+    "eps": {
+      "total": 1500,
+      "allocated": 1200,
+      "overallocated": false
+    },
+    "fpm": {
+      "total": 50000,
+      "allocated": 30000,
+      "overallocated": false
+    }
+  }
+}

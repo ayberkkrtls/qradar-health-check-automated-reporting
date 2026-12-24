@@ -1,0 +1,11 @@
+{
+  "unauthorized": {"status": 401},
+  "forbidden": {"status": 403},
+  "rate_limited": {"status": 429},
+  "redirect": {"status": 302},
+  "server_error": {"status": 503},
+  "search_error": {"status": "ERROR"},
+  "search_canceled": {"status": "CANCELED"},
+  "null_total": {"events": [{"total_events": null}]},
+  "zero_total": {"events": [{"total_events": 0}]}
+}

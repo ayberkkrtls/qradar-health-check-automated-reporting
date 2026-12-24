@@ -1,0 +1,22 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "qradar-health"
+version = "1.7.0"
+description = "QRadar read-only health check and offline HTML/JSON reporting"
+requires-python = ">=3.11"
+dependencies = ["tzdata>=2024.1; platform_system == 'Windows'"]
+
+[project.optional-dependencies]
+pdf = ["reportlab>=4.2,<5"]
+
+[project.scripts]
+qradar-health = "qradar_health.__main__:main"
+
+[tool.setuptools]
+packages = ["qradar_health"]
+
+[tool.setuptools.package-data]
+qradar_health = ["demo.json"]
